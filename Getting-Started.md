@@ -62,7 +62,7 @@ ManBot uses `config.json` for service-level settings and `.env` for secrets.
 Create a `.env` file in the root to store sensitive information:
 ```env
 TELEGRAM_BOT_TOKEN=8330977847:AAFaq... # Your BotFather token
-ALLOWED_USERS=92226334                # Your Telegram User ID
+ALLOWED_USERS=922634                # Your Telegram User ID
 ```
 
 ## 🏃 Running ManBot
