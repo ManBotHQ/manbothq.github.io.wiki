@@ -1,4 +1,12 @@
+ManBot's skill system is dynamic and filesystem-based. Adding a new skill is as simple as creating a folder and a markdown manual.
 
+## Skill Structure
+
+Every skill lives in the `/skills` directory:
+
+```
+skills/
+├── [skill-name]/
 │   └── SKILL.md      # The "Brain" of the skill
 └── CONFIG.md         # Global priority and descriptions
 ```
